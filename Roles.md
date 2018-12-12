@@ -4,7 +4,7 @@ There are 4 roles possible roles a player could be assigned. See the [mafiaroles
 
 Affilliation: Good
 
-Every night, the detective can inspect a player to test their affilliation
+Every night, the detective can inspect a player to discover their affilliation
 
 
 **Nurse (N):**
