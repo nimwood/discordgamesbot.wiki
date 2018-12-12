@@ -12,4 +12,4 @@ During the night, players with special abilities (D, N, M) will be asked to use 
 
 ## Win condition
 
-The game is won when there are no mafia left alive (innocents wins) or if there are an equal number of mafia and innocents
+The game is won when there are no mafia left alive (innocents wins) or if there are an equal number of mafia and innocents (mafia wins)
