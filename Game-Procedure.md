@@ -9,3 +9,7 @@ A player may be voted off during the day time, to vote off a player, the player 
 ## Night Time
 
 During the night, players with special abilities (D, N, M) will be asked to use their special abilities. The results of the night time actions will be revealed the next morning.
+
+## Win condition
+
+The game is won when there are no mafia left alive (innocents wins) or if there are an equal number of mafia and innocents
