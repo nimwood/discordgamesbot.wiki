@@ -2,27 +2,27 @@ There are 4 roles possible roles a player could be assigned. See the [mafiaroles
 
 **Detective (D):**
 
-Affilliation: Good
+Affilliation: Innocent
 
 Every night, the detective can inspect a player to discover their affilliation
 
 
 **Nurse (N):**
 
-Affilliation: Good
+Affilliation: Innocent
 
 Every night, the nurse can protect a player from being murdered by the mafia
 
 
 **Mafioso (M):**
 
-Affilliation: Evil
+Affilliation: Mafia
 
 Every night, the mafia can select one player to kill
 
 
 **Innocent (I):**
 
-Affilliation: Good
+Affilliation: Innocent
 
 No special abilities
